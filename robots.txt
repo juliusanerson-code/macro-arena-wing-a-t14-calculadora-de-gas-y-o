@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t14-calculadora-de-gas-y-o.pages.dev/sitemap.xml
